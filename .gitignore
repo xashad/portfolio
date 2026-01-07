@@ -1,0 +1,21 @@
+node_modules
+
+/.cache
+/build
+.env
+.DS_Store
+
+# Editor
+.idea
+.vscode
+*.swp
+*.swo
+*~
+
+# OS
+Thumbs.db
+
+/.dazl/
+/node_modules/
+/.react-router/
+/build/
